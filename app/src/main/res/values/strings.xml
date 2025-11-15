@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">Thirty Days of Recipes</string>
+    <string name="detail_screen_title">Recipe Details</string>
+    <string name="back_button">Back</string>
 
     <string name="day1">Ngày 1</string>
     <string name="day2">Ngày 2</string>
